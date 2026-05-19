@@ -18,6 +18,7 @@ class NoteService {
   /// Menambahkan note baru ke Firestore
   Future<void> addNote(Note note) async {
     await _notesCollection.add(note.toFirestore());
+    
   }
 
   /// Mengupdate note yang sudah ada
